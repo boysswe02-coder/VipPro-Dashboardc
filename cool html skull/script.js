@@ -1,8 +1,8 @@
 const KeyAuthApp = new KeyAuth({
-    name: "Vipprotool's Application", // App name 
-    ownerid: "HLJR4jnVuO", // Owner ID (make sure this is correct)
-    version: "1.0", // Application version. 
-});
+    name: "Jokerhur7's Application",
+    ownerid: "78rJe0ZzzQ",
+    version: "1.0",
+})
 
 // Ensure KeyAuth library is loaded before this script runs
 if (typeof KeyAuth === 'undefined') {
